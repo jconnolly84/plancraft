@@ -1,0 +1,22 @@
+{
+  "name": "plancraft",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PlanCraft: storyboards, mood boards, visualisation diagrams, concept designs and mind maps in your browser. Made for iMedia Genius.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "fabric": "^7.4.0",
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

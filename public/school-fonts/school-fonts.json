@@ -1,0 +1,4095 @@
+{
+ "source": "jconnolly84/vectorcraft font-library at db68c09379bd33e2c70a6d00e93034256102a476",
+ "families": [
+  {
+   "family": "Abril Fatface",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/abrilfatface/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/abrilfatface/AbrilFatface-Regular.ttf",
+     "size": 67364
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Alex Brush",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-alexbrush/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-alexbrush/AlexBrush-Regular.ttf",
+     "size": 116244
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Alfa Slab One",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/alfaslabone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/alfaslabone/AlfaSlabOne-Regular.ttf",
+     "size": 97376
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Allura",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-allura/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-allura/Allura-Regular.ttf",
+     "size": 246632
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Amatic SC",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/amaticsc/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/amaticsc/AmaticSC-Regular.ttf",
+     "size": 151624
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/amaticsc/AmaticSC-Bold.ttf",
+     "size": 156180
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Anonymous Pro",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-anonymouspro/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-anonymouspro/AnonymousPro-Regular.ttf",
+     "size": 158100
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-anonymouspro/AnonymousPro-Bold.ttf",
+     "size": 153616
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-anonymouspro/AnonymousPro-Italic.ttf",
+     "size": 144424
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-anonymouspro/AnonymousPro-BoldItalic.ttf",
+     "size": 141924
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Anton",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/anton/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/anton/Anton-Regular.ttf",
+     "size": 170812
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Architects Daughter",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-architectsdaughter/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-architectsdaughter/ArchitectsDaughter-Regular.ttf",
+     "size": 43352
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Archivo Black",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/archivoblack/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/archivoblack/ArchivoBlack-Regular.ttf",
+     "size": 90988
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Arvo",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-arvo/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-arvo/Arvo-Regular.ttf",
+     "size": 38780
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-arvo/Arvo-Bold.ttf",
+     "size": 37652
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-arvo/Arvo-Italic.ttf",
+     "size": 35156
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-arvo/Arvo-BoldItalic.ttf",
+     "size": 36872
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Astloch",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-astloch/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-astloch/Astloch-Regular.ttf",
+     "size": 51156
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-astloch/Astloch-Bold.ttf",
+     "size": 75732
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Audiowide",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/audiowide/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/audiowide/Audiowide-Regular.ttf",
+     "size": 69916
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bad Comic",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-bad-comic/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-bad-comic/BadComic-Regular.ttf",
+     "size": 416848
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-bad-comic/BadComic-Italic.ttf",
+     "size": 459904
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bangers",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/bangers/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/bangers/Bangers-Regular.ttf",
+     "size": 93148
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Barlow",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-barlow/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 250,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Thin.ttf",
+     "size": 101704
+    },
+    {
+     "style": "ExtraLight",
+     "weight": 275,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-ExtraLight.ttf",
+     "size": 102504
+    },
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Light.ttf",
+     "size": 103136
+    },
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Regular.ttf",
+     "size": 104068
+    },
+    {
+     "style": "Medium",
+     "weight": 500,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Medium.ttf",
+     "size": 103536
+    },
+    {
+     "style": "SemiBold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-SemiBold.ttf",
+     "size": 108348
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Bold.ttf",
+     "size": 108220
+    },
+    {
+     "style": "ExtraBold",
+     "weight": 800,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-ExtraBold.ttf",
+     "size": 110228
+    },
+    {
+     "style": "Black",
+     "weight": 900,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Black.ttf",
+     "size": 111116
+    },
+    {
+     "style": "Thin Italic",
+     "weight": 250,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-ThinItalic.ttf",
+     "size": 107296
+    },
+    {
+     "style": "ExtraLight Italic",
+     "weight": 275,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-ExtraLightItalic.ttf",
+     "size": 107988
+    },
+    {
+     "style": "Light Italic",
+     "weight": 300,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-LightItalic.ttf",
+     "size": 108924
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-Italic.ttf",
+     "size": 109624
+    },
+    {
+     "style": "Medium Italic",
+     "weight": 500,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-MediumItalic.ttf",
+     "size": 109184
+    },
+    {
+     "style": "SemiBold Italic",
+     "weight": 600,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-SemiBoldItalic.ttf",
+     "size": 111820
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-BoldItalic.ttf",
+     "size": 111996
+    },
+    {
+     "style": "ExtraBold Italic",
+     "weight": 800,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-ExtraBoldItalic.ttf",
+     "size": 113112
+    },
+    {
+     "style": "Black Italic",
+     "weight": 900,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-barlow/Barlow-BlackItalic.ttf",
+     "size": 114596
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bebas Neue",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/bebasneue/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/bebasneue/BebasNeue-Regular.ttf",
+     "size": 61400
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bitter",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-bitter/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 100,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-bitter/Bitter[wght].ttf",
+     "size": 328636
+    },
+    {
+     "style": "Thin Italic",
+     "weight": 100,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-bitter/Bitter-Italic[wght].ttf",
+     "size": 317652
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Black Ops One",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/blackopsone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/blackopsone/BlackOpsOne-Regular.ttf",
+     "size": 166532
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Blackcraft",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-blackcraft/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-blackcraft/Blackcraft.ttf",
+     "size": 473464
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bodoni Moda",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-bodonimoda/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/expanded-bodonimoda/BodoniModa[opsz,wght].ttf",
+     "size": 162104
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/expanded-bodonimoda/BodoniModa-Italic[opsz,wght].ttf",
+     "size": 176300
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bree Serif",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-breeserif/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-breeserif/BreeSerif-Regular.ttf",
+     "size": 46572
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bubblez Graffiti",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-bubblez-graffiti/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-bubblez-graffiti/BubblezGraffiti-Regular.ttf",
+     "size": 172536
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-bubblez-graffiti/BubblezGraffiti-Italic.ttf",
+     "size": 191296
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Bungee",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/bungee/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/bungee/Bungee-Regular.ttf",
+     "size": 118996
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Caladea",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/caladea/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/caladea/Caladea-Regular.ttf",
+     "size": 81600
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/caladea/Caladea-Bold.ttf",
+     "size": 84492
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/caladea/Caladea-Italic.ttf",
+     "size": 83780
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/caladea/Caladea-BoldItalic.ttf",
+     "size": 83356
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Carlito",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/carlito/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/carlito/Carlito-Regular.ttf",
+     "size": 628032
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/carlito/Carlito-Bold.ttf",
+     "size": 682468
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/carlito/Carlito-Italic.ttf",
+     "size": 615236
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/carlito/Carlito-BoldItalic.ttf",
+     "size": 808508
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Caveat",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/caveat/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/caveat/Caveat[wght].ttf",
+     "size": 403648
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Chewy",
+   "category": "Decorative",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/chewy/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/chewy/Chewy-Regular.ttf",
+     "size": 41248
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Cinzel",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/cinzel/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/cinzel/Cinzel[wght].ttf",
+     "size": 125468
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Comfortaa",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/comfortaa/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/comfortaa/Comfortaa[wght].ttf",
+     "size": 201756
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Coming Soon",
+   "category": "Handwritten",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/expanded-comingsoon/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-comingsoon/ComingSoon-Regular.ttf",
+     "size": 53256
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Cormorant Garamond",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/cormorantgaramond/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/cormorantgaramond/CormorantGaramond[wght].ttf",
+     "size": 1195560
+    },
+    {
+     "style": "Light Italic",
+     "weight": 300,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/cormorantgaramond/CormorantGaramond-Italic[wght].ttf",
+     "size": 715644
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Courgette",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/courgette/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/courgette/Courgette-Regular.ttf",
+     "size": 122072
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Cousine",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-cousine/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-cousine/Cousine-Regular.ttf",
+     "size": 296856
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-cousine/Cousine-Bold.ttf",
+     "size": 298048
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-cousine/Cousine-Italic.ttf",
+     "size": 306880
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-cousine/Cousine-BoldItalic.ttf",
+     "size": 308292
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Coustard",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-coustard/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-coustard/Coustard-Regular.ttf",
+     "size": 75432
+    },
+    {
+     "style": "Black",
+     "weight": 900,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-coustard/Coustard-Black.ttf",
+     "size": 78444
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Creepster",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/creepster/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/creepster/Creepster-Regular.ttf",
+     "size": 62724
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Crete Round",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-creteround/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-creteround/CreteRound-Regular.ttf",
+     "size": 59312
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-creteround/CreteRound-Italic.ttf",
+     "size": 67264
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Crimson Text",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-crimsontext/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-crimsontext/CrimsonText-Regular.ttf",
+     "size": 107200
+    },
+    {
+     "style": "SemiBold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-crimsontext/CrimsonText-SemiBold.ttf",
+     "size": 111176
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-crimsontext/CrimsonText-Bold.ttf",
+     "size": 112796
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-crimsontext/CrimsonText-Italic.ttf",
+     "size": 110216
+    },
+    {
+     "style": "SemiBold Italic",
+     "weight": 600,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-crimsontext/CrimsonText-SemiBoldItalic.ttf",
+     "size": 112120
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-crimsontext/CrimsonText-BoldItalic.ttf",
+     "size": 115112
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Cutive Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-cutivemono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-cutivemono/CutiveMono-Regular.ttf",
+     "size": 80004
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Dancing Script",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dancingscript/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/dancingscript/DancingScript[wght].ttf",
+     "size": 133636
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "DM Sans",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-dmsans/OFL.txt",
+   "faces": [
+    {
+     "style": "9pt Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      1000
+     ],
+     "file": "fonts/expanded-dmsans/DMSans[opsz,wght].ttf",
+     "size": 240164
+    },
+    {
+     "style": "9pt Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      1000
+     ],
+     "file": "fonts/expanded-dmsans/DMSans-Italic[opsz,wght].ttf",
+     "size": 285040
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "DM Serif Display",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-dmserifdisplay/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-dmserifdisplay/DMSerifDisplay-Regular.ttf",
+     "size": 76580
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-dmserifdisplay/DMSerifDisplay-Italic.ttf",
+     "size": 71208
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Drybrush",
+   "category": "Handwritten",
+   "licence": "CC0-1.0",
+   "licenceFile": "fonts/dafont-drybrush/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-drybrush/Drybrush.ttf",
+     "size": 291668
+    }
+   ],
+   "web": true,
+   "webNote": "CC0-1.0 (licence file checked)"
+  },
+  {
+   "family": "Eater",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-eater/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-eater/Eater-Regular.ttf",
+     "size": 83928
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "EB Garamond",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-ebgaramond/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      800
+     ],
+     "file": "fonts/expanded-ebgaramond/EBGaramond[wght].ttf",
+     "size": 851176
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      800
+     ],
+     "file": "fonts/expanded-ebgaramond/EBGaramond-Italic[wght].ttf",
+     "size": 754468
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Faster One",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-fasterone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-fasterone/FasterOne-Regular.ttf",
+     "size": 94044
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Fira Code",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-firacode/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/expanded-firacode/FiraCode[wght].ttf",
+     "size": 260364
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Fredericka the Great",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/frederickathegreat/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/frederickathegreat/FrederickatheGreat-Regular.ttf",
+     "size": 486016
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Fruktur",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-fruktur/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-fruktur/Fruktur-Regular.ttf",
+     "size": 211180
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-fruktur/Fruktur-Italic.ttf",
+     "size": 210784
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Germania One",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/germaniaone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/germaniaone/GermaniaOne-Regular.ttf",
+     "size": 33240
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Glitch Goblin",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-glitch-goblin/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-glitch-goblin/GlitchGoblin.ttf",
+     "size": 37368
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Gloria Hallelujah",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-gloriahallelujah/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-gloriahallelujah/GloriaHallelujah.ttf",
+     "size": 59812
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Great Vibes",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/greatvibes/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/greatvibes/GreatVibes-Regular.ttf",
+     "size": 457588
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Grenze Gotisch",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/grenzegotisch/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/grenzegotisch/GrenzeGotisch[wght].ttf",
+     "size": 193492
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Handlee",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-handlee/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-handlee/Handlee-Regular.ttf",
+     "size": 39132
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Help Me",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-help-me/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-help-me/HelpMe.ttf",
+     "size": 375016
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "IBM Plex Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-ibmplexmono/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 100,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-Thin.ttf",
+     "size": 137900
+    },
+    {
+     "style": "ExtraLight",
+     "weight": 200,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-ExtraLight.ttf",
+     "size": 135980
+    },
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-Light.ttf",
+     "size": 135216
+    },
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-Regular.ttf",
+     "size": 135580
+    },
+    {
+     "style": "Medium",
+     "weight": 500,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-Medium.ttf",
+     "size": 136704
+    },
+    {
+     "style": "SemiBold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-SemiBold.ttf",
+     "size": 140216
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-Bold.ttf",
+     "size": 137784
+    },
+    {
+     "style": "Thin Italic",
+     "weight": 100,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-ThinItalic.ttf",
+     "size": 146100
+    },
+    {
+     "style": "ExtraLight Italic",
+     "weight": 200,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-ExtraLightItalic.ttf",
+     "size": 144672
+    },
+    {
+     "style": "Light Italic",
+     "weight": 300,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-LightItalic.ttf",
+     "size": 143432
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-Italic.ttf",
+     "size": 143920
+    },
+    {
+     "style": "Medium Italic",
+     "weight": 500,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-MediumItalic.ttf",
+     "size": 144004
+    },
+    {
+     "style": "SemiBold Italic",
+     "weight": 600,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-SemiBoldItalic.ttf",
+     "size": 147368
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-ibmplexmono/IBMPlexMono-BoldItalic.ttf",
+     "size": 144512
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Inconsolata",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-inconsolata/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      200,
+      900
+     ],
+     "file": "fonts/expanded-inconsolata/Inconsolata[wdth,wght].ttf",
+     "size": 347180
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Indie Flower",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/indieflower/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/indieflower/IndieFlower-Regular.ttf",
+     "size": 108196
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Inter",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/inter/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/inter/Inter-Regular.ttf",
+     "size": 411640
+    },
+    {
+     "style": "SemiBold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/inter/Inter-SemiBold.ttf",
+     "size": 419744
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/inter/Inter-Bold.ttf",
+     "size": 420428
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/inter/Inter-Italic.ttf",
+     "size": 417388
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Italianno",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-italianno/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-italianno/Italianno-Regular.ttf",
+     "size": 223708
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Jacquard 12",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-jacquard12/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-jacquard12/Jacquard12-Regular.ttf",
+     "size": 118448
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Jacquard 24",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-jacquard24/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-jacquard24/Jacquard24-Regular.ttf",
+     "size": 313588
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Jacquarda Bastarda 9",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-jacquardabastarda9/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-jacquardabastarda9/JacquardaBastarda9-Regular.ttf",
+     "size": 100960
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "JetBrains Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-jetbrainsmono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      800
+     ],
+     "file": "fonts/expanded-jetbrainsmono/JetBrainsMono[wght].ttf",
+     "size": 187208
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      800
+     ],
+     "file": "fonts/expanded-jetbrainsmono/JetBrainsMono-Italic[wght].ttf",
+     "size": 191556
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Jolly Lodger",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-jollylodger/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-jollylodger/JollyLodger-Regular.ttf",
+     "size": 39800
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Josefin Slab",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-josefinslab/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 100,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      700
+     ],
+     "file": "fonts/expanded-josefinslab/JosefinSlab[wght].ttf",
+     "size": 48792
+    },
+    {
+     "style": "Thin Italic",
+     "weight": 100,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      700
+     ],
+     "file": "fonts/expanded-josefinslab/JosefinSlab-Italic[wght].ttf",
+     "size": 51020
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Just Another Hand",
+   "category": "Handwritten",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/expanded-justanotherhand/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-justanotherhand/JustAnotherHand-Regular.ttf",
+     "size": 191076
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Kalam",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/kalam/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/kalam/Kalam-Light.ttf",
+     "size": 437512
+    },
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/kalam/Kalam-Regular.ttf",
+     "size": 427360
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/kalam/Kalam-Bold.ttf",
+     "size": 460896
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Kaushan Script",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-kaushanscript/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-kaushanscript/KaushanScript-Regular.ttf",
+     "size": 210672
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Lato",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/lato/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/lato/Lato-Regular.ttf",
+     "size": 656568
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/lato/Lato-Bold.ttf",
+     "size": 656544
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/lato/Lato-Italic.ttf",
+     "size": 722900
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Lexend",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-lexend/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-lexend/Lexend[wght].ttf",
+     "size": 175756
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Liberation Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/liberation-mono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-mono/LiberationMono-Regular.ttf",
+     "size": 319508
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-mono/LiberationMono-Bold.ttf",
+     "size": 307996
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-mono/LiberationMono-Italic.ttf",
+     "size": 281536
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-mono/LiberationMono-BoldItalic.ttf",
+     "size": 284068
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Liberation Sans",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/liberation-sans/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-sans/LiberationSans-Regular.ttf",
+     "size": 410712
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-sans/LiberationSans-Bold.ttf",
+     "size": 414456
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-sans/LiberationSans-Italic.ttf",
+     "size": 415816
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-sans/LiberationSans-BoldItalic.ttf",
+     "size": 408996
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Liberation Serif",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/liberation-serif/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-serif/LiberationSerif-Regular.ttf",
+     "size": 393576
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-serif/LiberationSerif-Bold.ttf",
+     "size": 370096
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-serif/LiberationSerif-Italic.ttf",
+     "size": 375632
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/liberation-serif/LiberationSerif-BoldItalic.ttf",
+     "size": 376772
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Libre Baskerville",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-librebaskerville/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/expanded-librebaskerville/LibreBaskerville[wght].ttf",
+     "size": 171900
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/expanded-librebaskerville/LibreBaskerville-Italic[wght].ttf",
+     "size": 167456
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Libre Caslon Text",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-librecaslontext/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/expanded-librecaslontext/LibreCaslonText[wght].ttf",
+     "size": 126876
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/expanded-librecaslontext/LibreCaslonText-Italic[wght].ttf",
+     "size": 176200
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Lobster",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/lobster/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/lobster/Lobster-Regular.ttf",
+     "size": 406076
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Lora",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-lora/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/expanded-lora/Lora[wght].ttf",
+     "size": 212196
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      700
+     ],
+     "file": "fonts/expanded-lora/Lora-Italic[wght].ttf",
+     "size": 221232
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Luckiest Guy",
+   "category": "Decorative",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/luckiestguy/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/luckiestguy/LuckiestGuy-Regular.ttf",
+     "size": 73320
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Manrope",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-manrope/OFL.txt",
+   "faces": [
+    {
+     "style": "ExtraLight",
+     "weight": 200,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      200,
+      800
+     ],
+     "file": "fonts/expanded-manrope/Manrope[wght].ttf",
+     "size": 164700
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Marck Script",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-marckscript/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-marckscript/MarckScript-Regular.ttf",
+     "size": 83664
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "MedievalSharp",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-medievalsharp/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 500,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-medievalsharp/MedievalSharp.ttf",
+     "size": 148712
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Merriweather",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/merriweather/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/merriweather/Merriweather-Regular.ttf",
+     "size": 282844
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/merriweather/Merriweather-Bold.ttf",
+     "size": 282608
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/merriweather/Merriweather-Italic.ttf",
+     "size": 272256
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Monoton",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/monoton/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/monoton/Monoton-Regular.ttf",
+     "size": 51604
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Montserrat",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/montserrat/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 100,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/montserrat/Montserrat.ttf",
+     "size": 744936
+    },
+    {
+     "style": "Thin Italic",
+     "weight": 100,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/montserrat/Montserrat-Italic.ttf",
+     "size": 762376
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Neon Sans",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-neon-sans/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-neon-sans/NeonSans.ttf",
+     "size": 229756
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Neucha",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-neucha/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-neucha/Neucha.ttf",
+     "size": 141432
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "New Rocker",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/newrocker/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/newrocker/NewRocker-Regular.ttf",
+     "size": 173224
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Nosifer",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-nosifer/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-nosifer/Nosifer-Regular.ttf",
+     "size": 43272
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Nunito Sans",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/nunito-sans/OFL.txt",
+   "faces": [
+    {
+     "style": "12pt ExtraLight",
+     "weight": 200,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      200,
+      1000
+     ],
+     "file": "fonts/nunito-sans/NunitoSans.ttf",
+     "size": 571240
+    },
+    {
+     "style": "12pt ExtraLight Italic",
+     "weight": 200,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      200,
+      1000
+     ],
+     "file": "fonts/nunito-sans/NunitoSans-Italic.ttf",
+     "size": 558412
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Open Sans",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/open-sans/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      800
+     ],
+     "file": "fonts/open-sans/OpenSans.ttf",
+     "size": 532636
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      300,
+      800
+     ],
+     "file": "fonts/open-sans/OpenSans-Italic.ttf",
+     "size": 583992
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Orbitron",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/orbitron/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/orbitron/Orbitron[wght].ttf",
+     "size": 38576
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Oswald",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/oswald/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      200,
+      700
+     ],
+     "file": "fonts/oswald/Oswald[wght].ttf",
+     "size": 172088
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Outfit",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-outfit/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 100,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-outfit/Outfit[wght].ttf",
+     "size": 110884
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Overpass Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-overpassmono/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/expanded-overpassmono/OverpassMono[wght].ttf",
+     "size": 258800
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Pacifico",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/pacifico/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/pacifico/Pacifico-Regular.ttf",
+     "size": 329380
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Parisienne",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-parisienne/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-parisienne/Parisienne-Regular.ttf",
+     "size": 61248
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Patrick Hand",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/patrickhand/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/patrickhand/PatrickHand-Regular.ttf",
+     "size": 214772
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Patua One",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-patuaone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-patuaone/PatuaOne-Regular.ttf",
+     "size": 35624
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Permanent Marker",
+   "category": "Handwritten",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/permanentmarker/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/permanentmarker/PermanentMarker-Regular.ttf",
+     "size": 74632
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Pirata One",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/pirataone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/pirataone/PirataOne-Regular.ttf",
+     "size": 56316
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Playfair Display",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/playfair-display/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/playfair-display/PlayfairDisplay.ttf",
+     "size": 300724
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/playfair-display/PlayfairDisplay-Italic.ttf",
+     "size": 278688
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Poppins",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/poppins/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/poppins/Poppins-Regular.ttf",
+     "size": 160316
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/poppins/Poppins-Bold.ttf",
+     "size": 155996
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/poppins/Poppins-Italic.ttf",
+     "size": 184544
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Prata",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-prata/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-prata/Prata-Regular.ttf",
+     "size": 101284
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Press Start 2P",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/pressstart2p/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/pressstart2p/PressStart2P-Regular.ttf",
+     "size": 118204
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Quicksand",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/quicksand/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/quicksand/Quicksand[wght].ttf",
+     "size": 124824
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Raleway",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/raleway/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "weight": 100,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/raleway/Raleway[wght].ttf",
+     "size": 312352
+    },
+    {
+     "style": "Thin Italic",
+     "weight": 100,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/raleway/Raleway-Italic[wght].ttf",
+     "size": 318476
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Rampart One",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-rampartone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-rampartone/RampartOne-Regular.ttf",
+     "size": 3722352
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Righteous",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/righteous/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/righteous/Righteous-Regular.ttf",
+     "size": 43104
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Roboto",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/roboto/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/roboto/Roboto.ttf",
+     "size": 488584
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/roboto/Roboto-Italic.ttf",
+     "size": 530944
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Roboto Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-robotomono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      700
+     ],
+     "file": "fonts/expanded-robotomono/RobotoMono[wght].ttf",
+     "size": 183700
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      700
+     ],
+     "file": "fonts/expanded-robotomono/RobotoMono-Italic[wght].ttf",
+     "size": 196792
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Roboto Slab",
+   "category": "Slab Serif",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/expanded-robotoslab/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-robotoslab/RobotoSlab[wght].ttf",
+     "size": 251880
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Rock Salt",
+   "category": "Handwritten",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/expanded-rocksalt/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-rocksalt/RockSalt-Regular.ttf",
+     "size": 124372
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Rubik",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/rubik/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      900
+     ],
+     "file": "fonts/rubik/Rubik[wght].ttf",
+     "size": 359804
+    },
+    {
+     "style": "Light Italic",
+     "weight": 300,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      300,
+      900
+     ],
+     "file": "fonts/rubik/Rubik-Italic[wght].ttf",
+     "size": 354984
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Rubik Glitch",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-rubikglitch/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-rubikglitch/RubikGlitch-Regular.ttf",
+     "size": 407304
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Rubik Moonrocks",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-rubikmoonrocks/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-rubikmoonrocks/RubikMoonrocks-Regular.ttf",
+     "size": 403712
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Rye",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/rye/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/rye/Rye-Regular.ttf",
+     "size": 183244
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Sacramento",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/sacramento/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/sacramento/Sacramento-Regular.ttf",
+     "size": 79696
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Sanchez",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-sanchez/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-sanchez/Sanchez-Regular.ttf",
+     "size": 72552
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-sanchez/Sanchez-Italic.ttf",
+     "size": 75212
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Sancreek",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-sancreek/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-sancreek/Sancreek-Regular.ttf",
+     "size": 93252
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Satisfy",
+   "category": "Script",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/satisfy/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/satisfy/Satisfy-Regular.ttf",
+     "size": 47928
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Schoolbell",
+   "category": "Handwritten",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/expanded-schoolbell/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-schoolbell/Schoolbell-Regular.ttf",
+     "size": 48904
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Shadows Into Light",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/shadowsintolight/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/shadowsintolight/ShadowsIntoLight.ttf",
+     "size": 54304
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Share Tech Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-sharetechmono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-sharetechmono/ShareTechMono-Regular.ttf",
+     "size": 43272
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Slabo 27px",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-slabo27px/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-slabo27px/Slabo27px-Regular.ttf",
+     "size": 56088
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Source Code Pro",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-sourcecodepro/OFL.txt",
+   "faces": [
+    {
+     "style": "ExtraLight",
+     "weight": 200,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      200,
+      900
+     ],
+     "file": "fonts/expanded-sourcecodepro/SourceCodePro[wght].ttf",
+     "size": 212340
+    },
+    {
+     "style": "ExtraLight Italic",
+     "weight": 200,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      200,
+      900
+     ],
+     "file": "fonts/expanded-sourcecodepro/SourceCodePro-Italic[wght].ttf",
+     "size": 174852
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Source Sans 3",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/source-sans-3/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-sans-3/SourceSans3-Regular.ttf",
+     "size": 431196
+    },
+    {
+     "style": "Semibold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-sans-3/SourceSans3-Semibold.ttf",
+     "size": 425904
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-sans-3/SourceSans3-Bold.ttf",
+     "size": 428176
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-sans-3/SourceSans3-It.ttf",
+     "size": 315812
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Source Serif 4",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/source-serif-4/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-serif-4/SourceSerif4-Regular.ttf",
+     "size": 261868
+    },
+    {
+     "style": "Semibold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-serif-4/SourceSerif4-Semibold.ttf",
+     "size": 272088
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-serif-4/SourceSerif4-Bold.ttf",
+     "size": 271568
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/source-serif-4/SourceSerif4-It.ttf",
+     "size": 187808
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Space Grotesk",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-spacegrotesk/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      300,
+      700
+     ],
+     "file": "fonts/expanded-spacegrotesk/SpaceGrotesk[wght].ttf",
+     "size": 136676
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-spacemono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-spacemono/SpaceMono-Regular.ttf",
+     "size": 99356
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-spacemono/SpaceMono-Bold.ttf",
+     "size": 98232
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-spacemono/SpaceMono-Italic.ttf",
+     "size": 121396
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-spacemono/SpaceMono-BoldItalic.ttf",
+     "size": 111904
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Special Elite",
+   "category": "Decorative",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/specialelite/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/specialelite/SpecialElite-Regular.ttf",
+     "size": 166180
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Speed Freak",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-speed-freak/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-speed-freak/SpeedFreak-Regular.ttf",
+     "size": 34240
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-speed-freak/SpeedFreak-Italic.ttf",
+     "size": 34044
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Stalinist One",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-stalinistone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-stalinistone/StalinistOne-Regular.ttf",
+     "size": 48808
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Star Minor",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-star-minor/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-star-minor/StarMinor.ttf",
+     "size": 83208
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Sue Ellen Francisco",
+   "category": "Handwritten",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-sueellenfrancisco/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-sueellenfrancisco/SueEllenFrancisco-Regular.ttf",
+     "size": 60728
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Syne Mono",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-synemono/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-synemono/SyneMono-Regular.ttf",
+     "size": 72240
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Tangerine",
+   "category": "Script",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-tangerine/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-tangerine/Tangerine-Regular.ttf",
+     "size": 60648
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-tangerine/Tangerine-Bold.ttf",
+     "size": 65464
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "UnifrakturCook",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/unifrakturcook/OFL.txt",
+   "faces": [
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/unifrakturcook/UnifrakturCook-Bold.ttf",
+     "size": 42688
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "UnifrakturMaguntia",
+   "category": "Blackletter",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/unifrakturmaguntia/OFL.txt",
+   "faces": [
+    {
+     "style": "Book",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/unifrakturmaguntia/UnifrakturMaguntia-Book.ttf",
+     "size": 88508
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Urbanist",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-urbanist/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-urbanist/Urbanist[wght].ttf",
+     "size": 84840
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-urbanist/Urbanist-Italic[wght].ttf",
+     "size": 87508
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Vollkorn",
+   "category": "Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-vollkorn/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/expanded-vollkorn/Vollkorn[wght].ttf",
+     "size": 577864
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      400,
+      900
+     ],
+     "file": "fonts/expanded-vollkorn/Vollkorn-Italic[wght].ttf",
+     "size": 441264
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "VT323",
+   "category": "Monospace",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-vt323/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-vt323/VT323-Regular.ttf",
+     "size": 153116
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Wallpoet",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-wallpoet/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-wallpoet/Wallpoet-Regular.ttf",
+     "size": 39904
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Westhorn",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/dafont-westhorn/License.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-westhorn/Westhorn-Regular.ttf",
+     "size": 124020
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/dafont-westhorn/Westhorn-Italic.ttf",
+     "size": 130892
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Work Sans",
+   "category": "Sans Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-worksans/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-worksans/WorkSans[wght].ttf",
+     "size": 361072
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": true,
+     "wght": [
+      100,
+      900
+     ],
+     "file": "fonts/expanded-worksans/WorkSans-Italic[wght].ttf",
+     "size": 336756
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Yellowtail",
+   "category": "Script",
+   "licence": "Apache-2.0",
+   "licenceFile": "fonts/expanded-yellowtail/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-yellowtail/Yellowtail-Regular.ttf",
+     "size": 62216
+    }
+   ],
+   "web": true,
+   "webNote": "Apache-2.0 (licence file checked)"
+  },
+  {
+   "family": "Zen Tokyo Zoo",
+   "category": "Decorative",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-zentokyozoo/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zentokyozoo/ZenTokyoZoo-Regular.ttf",
+     "size": 92176
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  },
+  {
+   "family": "Zilla Slab",
+   "category": "Slab Serif",
+   "licence": "OFL-1.1",
+   "licenceFile": "fonts/expanded-zillaslab/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "weight": 300,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-Light.ttf",
+     "size": 265056
+    },
+    {
+     "style": "Regular",
+     "weight": 400,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-Regular.ttf",
+     "size": 270104
+    },
+    {
+     "style": "Medium",
+     "weight": 500,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-Medium.ttf",
+     "size": 268184
+    },
+    {
+     "style": "SemiBold",
+     "weight": 600,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-SemiBold.ttf",
+     "size": 270088
+    },
+    {
+     "style": "Bold",
+     "weight": 700,
+     "italic": false,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-Bold.ttf",
+     "size": 273044
+    },
+    {
+     "style": "Light Italic",
+     "weight": 300,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-LightItalic.ttf",
+     "size": 270260
+    },
+    {
+     "style": "Italic",
+     "weight": 400,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-Italic.ttf",
+     "size": 277732
+    },
+    {
+     "style": "Medium Italic",
+     "weight": 500,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-MediumItalic.ttf",
+     "size": 276812
+    },
+    {
+     "style": "SemiBold Italic",
+     "weight": 600,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-SemiBoldItalic.ttf",
+     "size": 277604
+    },
+    {
+     "style": "Bold Italic",
+     "weight": 700,
+     "italic": true,
+     "variable": false,
+     "wght": null,
+     "file": "fonts/expanded-zillaslab/ZillaSlab-BoldItalic.ttf",
+     "size": 280236
+    }
+   ],
+   "web": true,
+   "webNote": "OFL-1.1 (licence file checked)"
+  }
+ ]
+}
