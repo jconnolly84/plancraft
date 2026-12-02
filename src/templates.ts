@@ -8,7 +8,7 @@ import { TITLE_FONT, TEXT_FONT } from './fonts';
 export type Template = { id: string; name: string; desc: string; icon: string; size: string; title: string; tip?: string };
 export const TEMPLATES: Template[] = [
   { id: 'blank', name: 'Blank page', desc: 'Start with an empty page', icon: 'page', size: 'a4l', title: 'My plan' },
-  { id: 'storyboard', name: 'Storyboard', desc: 'Frames for each shot, with timing, camera and sound notes', icon: 'story', size: 'a4l', title: 'My storyboard',
+  { id: 'storyboard', name: 'Storyboard', desc: 'Frames for your shots, with a notes box under each', icon: 'story', size: 'a4l', title: 'My storyboard',
     tip: 'Double-click a frame to add a sketch or photo. Click the notes under it to fill them in. Add more pages with + at the bottom.' },
   { id: 'mood', name: 'Mood board', desc: 'Pictures, colour palette, fonts and keywords', icon: 'mood', size: 'a4l', title: 'My mood board',
     tip: 'Drag pictures from your computer onto the frames. Click a colour swatch to change its colour.' },
@@ -61,18 +61,17 @@ export async function buildTemplate(ed: Editor, id: string, opts: { shots?: numb
       for (let i = 0; i < n; i++) {
         const c = i % cols, r = Math.floor(i / cols);
         const x = m + c * (cw + g), y = top + r * (chAll + g);
-        const shot = at(ed, ed.makeBox('label', `Shot ${start + i}`, { fontSize: fs * 1.1, fontWeight: 700, fill: '#ffffff', pcFill: '#0f172a', pcStroke: '#0f172a', pcShape: 'pill', pcPadF: 0.35 }), x, y);
-        const sh = shot.outline().height;
-        at(ed, ed.makeBox('text', 'Time:', { fontSize: fs, fill: '#334155', width: cw * 0.4, pcRole: 'time' }), x + cw * 0.6, y + sh / 2 - fs * 0.6);
+        // No shot numbers or "Time:" (OCR's own template has neither): pupils write them in the notes.
+        const sh = 0;
         // The frame is 16:9; the notes box fills the space under it.
         const notesMin = lines * fs * 1.3 * 1.13 + fs * 1.2;
-        const fy = y + sh + 8 * U;
-        const fh = Math.min(cw * 9 / 16, chAll - sh - 8 * U - notesMin - 10 * U);
+        const fy = y;
+        const fh = Math.min(cw * 9 / 16, chAll - sh - notesMin - 10 * U);
         const fw = Math.min(cw, fh * 16 / 9);
         frame(ed, x + (cw - fw) / 2, fy, fw, fh, { stroke: '#0f172a', strokeWidth: 2.5 * U, fill: '#f1f5f9', pcHint: 'Double-click to add a sketch' });
-        const room = chAll - sh - 8 * U - fh - 10 * U;
+        const room = chAll - sh - fh - 10 * U;
         const lh = Math.max(1.3, Math.min(2.4, (room - fs * 1.2) / (lines * fs * 1.13)));
-        const notes = ed.makeBox('text', notesText, { fontSize: fs, width: cw - fs * 1.2, pcShape: 'rect', pcFill: '#f8fafc', pcStroke: '#cbd5e1', pcStrokeW: 1.5 * U, pcPadF: 0.6, lineHeight: lh, fill: '#334155', pcRole: 'notes', pcHint: 'Type your notes for this shot' });
+        const notes = ed.makeBox('text', notesText, { fontSize: fs, width: cw - fs * 1.2, pcShape: 'rect', pcFill: '#f8fafc', pcStroke: '#cbd5e1', pcStrokeW: 1.5 * U, pcPadF: 0.6, lineHeight: lh, fill: '#334155', pcRole: 'notes', pcHint: 'Type your notes' });
         at(ed, notes, x, fy + fh + 10 * U);
       }
       break;

@@ -555,7 +555,7 @@ export class UI {
     ($('#pg-right') as HTMLButtonElement).disabled = ed.current >= ed.doc.pages.length - 1;
     ($('#title') as HTMLInputElement).value = ed.doc.title;
     const nt = nextPageTpl(ed.page?.tpl);
-    $('#pg-add').textContent = nt ? `+ Next storyboard page (shots ${nt.start}–${nt.start! + nt.n! - 1})` : '+ Add page';
+    $('#pg-add').textContent = nt ? '+ Next storyboard page' : '+ Add page';
     this.undoState();
     if (!ed.canvas.getActiveObjects().length) this.props([]);
   }
@@ -746,8 +746,7 @@ export class UI {
         items: [
           '<strong>Double-click</strong> a frame to add your sketch, or a photo of a sketch you drew on paper.',
           'Click the box under a frame and type your notes for that shot. Press <kbd>Esc</kbd> when you have finished.',
-          'Click next to <strong>Time:</strong> to type the timing.',
-          'Need more shots? Click <strong>Next storyboard page</strong> at the bottom. The shot numbers carry on.',
+          'Need more shots? Click <strong>Next storyboard page</strong> at the bottom.',
         ],
       },
       mood: {
@@ -794,7 +793,7 @@ export class UI {
       ${sec('2. Pictures and sketches', '<p>Draw your sketch on paper and take a photo of it. Then click <strong>Picture</strong>, drag the photo onto the page, or paste it with <kbd>Ctrl</kbd>+<kbd>V</kbd>.</p><p>Drop a picture on a <strong>frame</strong> to fill it. <strong>Double-click</strong> a picture in a frame to move or zoom it inside. Tick <em>Make my sketch clearer</em> to whiten the paper and darken the lines of a photo of a sketch.</p>')}
       ${sec('3. Annotate', '<p>Click <strong>Annotate</strong> to add a label joined to a dot. Type the label, then drag the <strong>dot</strong> onto the part of your design it is about. The line follows when you move either end.</p><p>Empty labels show grey words such as <em>Type a label</em>. These are only on screen: they are never saved in a picture or PDF.</p><p><button type="button" data-howto="label">Show me how to label</button></p><p><strong>Number</strong> adds 1, 2, 3 markers if you would rather explain everything in a key.</p>')}
       ${sec('4. Mind maps', '<p>Click <strong>Mind map</strong> and type your main idea. With an idea selected, press <kbd>Tab</kbd> to add a branch, or <kbd>Enter</kbd> to add an idea next to it. Type straight away to change the words.</p><p><strong>Tidy the map</strong> spreads everything out evenly. Each main branch has its own colour.</p>')}
-      ${sec('5. Storyboards', '<p>Add a sketch or photo to each frame, then click the box underneath and type your notes for that shot. Add more pages with <em>Next storyboard page</em> at the bottom: the shot numbers carry on.</p>')}
+      ${sec('5. Storyboards', '<p>Add a sketch or photo to each frame, then click the box underneath and type your notes for that shot. Add more pages with <em>Next storyboard page</em> at the bottom.</p>')}
       ${sec('6. Mood boards', '<p>Drop pictures onto the frames. Click a <strong>colour swatch</strong> to change its colour: the colour code shows underneath. Change the font samples and keywords to suit your theme.</p>')}
       ${sec('7. Text, notes, shapes and arrows', '<p><strong>Text</strong> has titles, headings, text and handwriting. <strong>Sticky note</strong> adds a coloured note. <strong>Shapes</strong> and <strong>Lines</strong> add boxes, circles and arrows.</p><p><strong>Join</strong> draws an arrow from one thing to another. It stays joined when you move them, which is good for flow charts.</p><p>Select something to change its colours, font and size on the right.</p>')}
       ${sec('8. Pages', '<p>Use the strip at the bottom to add, copy, move and delete pages. <em>Add a template page</em> puts a storyboard, mood board or mind map in the same file, so your whole plan is together.</p>')}

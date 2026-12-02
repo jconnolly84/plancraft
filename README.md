@@ -8,7 +8,7 @@ Nothing to install, no account, and nothing is uploaded. Your pictures stay on y
 
 ## What you can make
 
-- **Storyboards:** 4, 6 or 9 shots a page, with a frame for each sketch and notes for the shot type, camera movement, sound and lighting. The shot numbers carry on when you add pages.
+- **Storyboards:** 4, 6 or 9 frames a page, laid out like the exam board's own template: a frame for each sketch with an empty notes box under it, where pupils write the shot number, timing and their own notes.
 - **Mood boards:** picture frames, a colour palette with colour codes, font samples and keywords.
 - **Visualisation diagrams:** your design in the middle with labelled annotations around it.
 - **Concept designs:** take a photo of a sketch on paper, upload it, and annotate it. A label is joined to a dot, and you drag the dot onto the part you mean. *Make my sketch clearer* whitens the paper and darkens the lines.
