@@ -762,6 +762,7 @@ export class UI {
           '<strong>Double-click</strong> a frame to add your sketch, or a photo of a sketch you drew on paper.',
           'Click the box under a frame and type your notes for that shot. Press <kbd>Esc</kbd> when you have finished.',
           'Need more shots? Click <strong>Next storyboard page</strong> at the bottom.',
+          '<strong>Remember</strong> to add the essential components that a storyboard needs.',
         ],
       },
       mood: {
