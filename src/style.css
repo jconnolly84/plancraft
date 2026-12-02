@@ -196,3 +196,15 @@ button.big { padding: 11px 20px; font-size: 15px; border-radius: 10px; }
 @media (max-height: 880px) and (min-width: 901px) and (max-width: 1100px) {
   #app { grid-template-columns: 130px 1fr 250px; }
 }
+
+/* "How to" popup */
+dialog.small { width: 470px; }
+.howto { padding: 20px 24px 18px; line-height: 1.5; }
+.howto h2 { font-family: "Poppins", system-ui, sans-serif; font-size: 20px; margin: 0 0 10px; color: #1e1b4b; }
+.howto-pic { display: grid; place-items: center; background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 8px; margin-bottom: 8px; }
+.howto-pic svg { max-width: 100%; height: auto; }
+.howto ol { margin: 8px 0; padding-left: 22px; }
+.howto li { margin: 6px 0; }
+.howto .own { background: #eef2ff; border-radius: 10px; padding: 8px 12px; color: #3730a3; font-weight: 500; margin: 12px 0; }
+.howto-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.howto-foot .row { margin: 0; color: var(--muted); }

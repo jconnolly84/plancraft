@@ -37,11 +37,11 @@ function frame(ed: Editor, x: number, y: number, w: number, h: number, extra: an
   ed.canvas.add(f);
   return f;
 }
-const header = (ed: Editor, title: string, sub?: string) => {
+const header = (ed: Editor, title: string, sub?: string, subHint = '') => {
   const U = ed.U, m = 56 * U;
   const t = at(ed, ed.makeBox('title', title, { fontSize: 46 * U }), m, 40 * U);
   let bottom = t.outline().top + t.outline().height;
-  if (sub) { const s = at(ed, ed.makeBox('text', sub, { fontSize: 19 * U, fill: '#475569', width: ed.size.w - 2 * m }), m, bottom + 6 * U); bottom = s.outline().top + s.outline().height; }
+  if (sub !== undefined) { const s = at(ed, ed.makeBox('text', sub, { fontSize: 19 * U, fill: '#475569', width: ed.size.w - 2 * m, pcHint: subHint }), m, bottom + 6 * U); bottom = s.outline().top + s.outline().height; }
   return bottom + 26 * U;
 };
 
@@ -55,7 +55,8 @@ export async function buildTemplate(ed: Editor, id: string, opts: { shots?: numb
       const g = 30 * U, cw = (W - 2 * m - (cols - 1) * g) / cols, chAll = (H - top - m - (rows - 1) * g) / rows;
       const small = n >= 9;
       const fs = (small ? 14 : n === 4 ? 18 : 16) * U;
-      const notesText = small ? 'Shot / angle:\nSound:\nNotes:' : 'Shot type and angle:\nCamera movement:\nSound / dialogue:\nLighting / location:';
+      // An empty notes box (no headings): pupils decide what to write about each shot.
+      const notesText = small ? '\n\n' : '\n\n\n';
       const lines = notesText.split('\n').length;
       for (let i = 0; i < n; i++) {
         const c = i % cols, r = Math.floor(i / cols);
@@ -71,13 +72,13 @@ export async function buildTemplate(ed: Editor, id: string, opts: { shots?: numb
         frame(ed, x + (cw - fw) / 2, fy, fw, fh, { stroke: '#0f172a', strokeWidth: 2.5 * U, fill: '#f1f5f9', pcHint: 'Double-click to add a sketch' });
         const room = chAll - sh - 8 * U - fh - 10 * U;
         const lh = Math.max(1.3, Math.min(2.4, (room - fs * 1.2) / (lines * fs * 1.13)));
-        const notes = ed.makeBox('text', notesText, { fontSize: fs, width: cw - fs * 1.2, pcShape: 'rect', pcFill: '#f8fafc', pcStroke: '#cbd5e1', pcStrokeW: 1.5 * U, pcPadF: 0.6, lineHeight: lh, fill: '#334155', pcRole: 'notes' });
+        const notes = ed.makeBox('text', notesText, { fontSize: fs, width: cw - fs * 1.2, pcShape: 'rect', pcFill: '#f8fafc', pcStroke: '#cbd5e1', pcStrokeW: 1.5 * U, pcPadF: 0.6, lineHeight: lh, fill: '#334155', pcRole: 'notes', pcHint: 'Type your notes for this shot' });
         at(ed, notes, x, fy + fh + 10 * U);
       }
       break;
     }
     case 'mood': {
-      const top = header(ed, 'Mood board: my theme', 'Who is it for? What look and feeling should it give?');
+      const top = header(ed, 'Mood board', '', 'Type a subtitle');
       const side = Math.round((W - 2 * m) * 0.27), gap = 18 * U;
       const lw = W - 2 * m - side - 30 * U, lh = H - top - m;
       // A 4 x 3 grid with a big picture top-left and a wide one top-right.
@@ -102,21 +103,22 @@ export async function buildTemplate(ed: Editor, id: string, opts: { shots?: numb
       y = f2.getBoundingRect().top + f2.getBoundingRect().height + 22 * U;
       h3('Keywords');
       let kx = sx;
-      for (const w of ['bold', 'bright', 'fun']) {
-        const k = ed.makeBox('label', w, { pcShape: 'pill', pcFill: '#e0f2fe', pcStroke: '#0369a1', pcStrokeW: 2 * U, fontSize: 20 * U });
+      for (let i = 0; i < 3; i++) {
+        const k = ed.makeBox('label', '', { pcShape: 'pill', pcFill: '#e0f2fe', pcStroke: '#0369a1', pcStrokeW: 2 * U, fontSize: 20 * U, pcHint: 'Keyword' });
         at(ed, k, kx, y);
         kx += k.width + k.pad() * 2 + 10 * U;
       }
       break;
     }
     case 'visual': {
-      const top = header(ed, 'Visualisation diagram: my product', 'Client:                                   Target audience:                                   Name:');
+      const top = header(ed, 'Visualisation diagram', 'Name:');
       const fw = W * 0.4, fh = H - top - m - 10 * U;
       const fx = (W - fw) / 2, fy = top;
       const f = frame(ed, fx, fy, fw, fh, { pcHint: 'Double-click to add your design', stroke: '#94a3b8', strokeWidth: 2 * U, pcRole: 'sketch' });
       void f;
-      const left = ['Layout: where the main parts go', 'Colours: which colours and why', 'Fonts: the styles of the text'];
-      const right = ['Images: the pictures or graphics', 'Text: the words on it', 'Audience: why it suits them'];
+      // Six empty labels: pupils write their own annotations.
+      const left = ['', '', ''];
+      const right = ['', '', ''];
       const lx = m + 150 * U, rx = W - m - 150 * U;
       left.forEach((t, i) => {
         const y = fy + fh * (0.17 + i * 0.33);
@@ -129,14 +131,14 @@ export async function buildTemplate(ed: Editor, id: string, opts: { shots?: numb
       break;
     }
     case 'concept': {
-      const top = header(ed, 'Concept design: my idea', 'Version 1   Name:');
+      const top = header(ed, 'Concept design', 'Name:');
       const fw = W * 0.56, fh = H - top - m;
       const f = frame(ed, (W - fw) / 2, top, fw, fh, { pcHint: 'Double-click to add a photo of your sketch', pcRole: 'sketch', pcClean: false });
       if (opts.asset) ed.fillFrame(f, opts.asset);
       const r = f.getBoundingRect();
-      ed.addAnnotation(new Point(r.left + r.width * 0.3, r.top + r.height * 0.3), 'What is this part? Why did you choose it?', new Point(m + 150 * U, r.top + r.height * 0.25));
-      ed.addAnnotation(new Point(r.left + r.width * 0.7, r.top + r.height * 0.65), 'Colour or material ideas', new Point(W - m - 150 * U, r.top + r.height * 0.7));
-      const n = ed.addBox('note', new Point(W - m - 140 * U, top + 90 * U), 'Ideas to improve it:');
+      ed.addAnnotation(new Point(r.left + r.width * 0.3, r.top + r.height * 0.3), '', new Point(m + 150 * U, r.top + r.height * 0.25));
+      ed.addAnnotation(new Point(r.left + r.width * 0.7, r.top + r.height * 0.65), '', new Point(W - m - 150 * U, r.top + r.height * 0.7));
+      const n = ed.addBox('note', new Point(W - m - 140 * U, top + 90 * U), '', { pcHint: 'Type a note' });
       void n;
       break;
     }

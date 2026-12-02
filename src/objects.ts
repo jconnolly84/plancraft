@@ -20,7 +20,9 @@ export type BoxShape = 'none' | 'rect' | 'round' | 'pill' | 'ellipse' | 'note' |
 
 export class Box extends Textbox {
   static type = 'Box';
-  static customProperties = ['pcShape', 'pcFill', 'pcStroke', 'pcStrokeW', 'pcPadF', 'pcShadow', 'pcAuto', 'pcMaxW'];
+  static customProperties = ['pcShape', 'pcFill', 'pcStroke', 'pcStrokeW', 'pcPadF', 'pcShadow', 'pcAuto', 'pcMaxW', 'pcHint'];
+  /** Grey words shown on screen (never exported) while the box is empty, such as "Type a label". */
+  declare pcHint: string;
   declare pcShape: BoxShape;
   declare pcFill: string;
   declare pcStroke: string;
@@ -48,6 +50,14 @@ export class Box extends Textbox {
     this.pcShadow ??= false;
     this.pcAuto ??= false;
     this.pcMaxW ??= 0;
+    this.pcHint ??= '';
+  }
+
+  isBlank() { return !(this.text || '').trim(); }
+  private hintWidth() {
+    const ctx = document.createElement('canvas').getContext('2d')!;
+    ctx.font = `${this.fontStyle || 'normal'} ${this.fontWeight || 'normal'} ${this.fontSize}px "${this.fontFamily}"`;
+    return ctx.measureText(this.pcHint).width;
   }
 
   /** Space between the text and the shape around it (page units). */
@@ -61,9 +71,25 @@ export class Box extends Textbox {
     this.initDimensions();
     let tw = 0;
     for (let i = 0; i < this._textLines.length; i++) tw = Math.max(tw, this.getLineWidth(i));
+    if (this.pcHint && this.isBlank()) tw = Math.max(tw, this.hintWidth());
     this.set({ width: Math.max(this.fontSize * 0.8, Math.ceil(tw) + 2) });
     this.initDimensions();
     this.setCoords();
+  }
+
+  _render(ctx: CanvasRenderingContext2D) {
+    super._render(ctx);
+    if (!this.pcHint || !this.isBlank() || this.isEditing || renderState.exporting) return;
+    ctx.save();
+    ctx.font = `${this.fontStyle || 'normal'} ${this.fontWeight || 'normal'} ${this.fontSize}px "${this.fontFamily}"`;
+    ctx.fillStyle = (this.fill as string) || '#0f172a';
+    ctx.globalAlpha = 0.42;
+    ctx.textBaseline = 'top';
+    const a = this.textAlign;
+    ctx.textAlign = a === 'center' ? 'center' : a === 'right' ? 'right' : 'left';
+    const x = a === 'center' ? 0 : a === 'right' ? this.width / 2 : -this.width / 2;
+    ctx.fillText(this.pcHint, x, -this.height / 2 + this.fontSize * 0.1, Math.max(this.width, 1));
+    ctx.restore();
   }
 
   shapePath(ctx: CanvasRenderingContext2D) {

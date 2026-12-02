@@ -555,11 +555,11 @@ export class Editor {
   }
 
   /** An annotation: a label joined by a line to a pin you drag onto the thing you mean. */
-  addAnnotation(pinAt?: Point, text = 'Label', labelAt?: Point, colour = ANNOT): Box {
+  addAnnotation(pinAt?: Point, text = '', labelAt?: Point, colour = ANNOT): Box {
     const U = this.U;
     const pin = pinAt || this.viewCentre();
     const lp = labelAt || new Point(clamp(pin.x + 230 * U, 160 * U, this.size.w - 160 * U), clamp(pin.y - 140 * U, 60 * U, this.size.h - 60 * U));
-    const label = this.makeBox('label', text, { pcStroke: colour, pcRole: 'annotation' });
+    const label = this.makeBox('label', text, { pcStroke: colour, pcRole: 'annotation', pcHint: 'Type a label' });
     label.setPositionByOrigin(lp, 'center', 'center');
     this.prepare(label);
     const dot = new Pin({ fill: colour, radius: 9 * U, strokeWidth: 3 * U, pcOwner: label.pcId } as any);

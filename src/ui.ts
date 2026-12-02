@@ -252,9 +252,10 @@ export class UI {
       case 'note': { const b = ed.addBox('note'); b.enterEditing(); b.selectAll(); break; }
       case 'annotate': {
         const at = sel && !(sel instanceof ActiveSelection) && !(sel instanceof Connector) ? sel.getCenterPoint() : undefined;
-        const b = ed.addAnnotation(at, 'Label');
-        b.enterEditing(); b.selectAll();
-        toast('Type your label, then drag the dot onto the part you mean.');
+        const b = ed.addAnnotation(at, '');
+        const type = () => { ed.select(b); b.enterEditing(); b.selectAll(); ed.canvas.requestRenderAll(); };
+        // If the "how to label" popup opens, start typing only after it is closed.
+        if (!this.howTo('label', false, type)) { type(); toast('Type your label, then drag the red dot onto the part you mean.'); }
         break;
       }
       case 'marker': ed.addMarker(); break;
@@ -388,6 +389,7 @@ export class UI {
       k.push(h('h2', {}, 'Annotation'), h('p', { class: 'tip' }, 'Double-click to change the words. Drag the label to move it, and drag the dot onto the part of your design it is about.'));
       k.push(colour('Annotation colour', t.pcStroke, c => { ed.setAnnotationColour(t, c || ANNOT_COLOURS[0]); this.props([t]); }, { list: ANNOT_COLOURS }));
       k.push(h('button', { type: 'button', class: 'wide-btn', onclick: () => this.addThing('annotate') }, '+ Add another annotation'));
+      k.push(h('button', { type: 'button', class: 'wide-btn', onclick: () => this.howTo('label', true) }, 'How to label'));
       k.push(h('h3', {}, 'Words'), ...this.textFields(t));
       k.push(...this.shapeFields(t, false));
       return k;
@@ -577,7 +579,7 @@ export class UI {
     }
     await ed.addPage('template', e => buildTemplate(e, tplId), { id: tplId });
     const t = TEMPLATES.find(x => x.id === tplId);
-    if (t?.tip) toast(t.tip, 'info', 8000);
+    if (!this.howTo(tplId) && t?.tip) toast(t.tip, 'info', 8000);
   }
 
   // ---- start screen ---------------------------------------------------------------------------
@@ -601,7 +603,7 @@ export class UI {
       const tpl: PageTpl | undefined = pick.id === 'storyboard' ? { id: 'storyboard', n: shots, start: 1 } : pick.id === 'blank' ? undefined : { id: pick.id };
       await ed.newDoc(pick.title, sizeId, e => buildTemplate(e, pick.id, { shots, start: 1, asset }), tpl);
       this.after();
-      if (pick.tip) toast(pick.tip, 'info', 9000);
+      if (!this.howTo(pick.id) && pick.tip) toast(pick.tip, 'info', 9000);
     };
     const concNo = h('button', { type: 'button', class: 'link', onclick: () => { if (okToLose()) start(); } }, 'or start without a photo');
     const draw = () => {
@@ -666,7 +668,7 @@ export class UI {
     const ed = this.ed;
     const field = () => { const a = document.activeElement as HTMLElement | null; return !!a && (a.tagName === 'INPUT' || a.tagName === 'SELECT' || (a.tagName === 'TEXTAREA' && !a.hasAttribute('data-fabric')) || a.isContentEditable); };
     const editing = () => { const o = ed.canvas.getActiveObject() as any; return o?.isEditing ? (o as Box) : null; };
-    const blocked = () => ($('#welcome') as HTMLDialogElement).open;
+    const blocked = () => ($('#welcome') as HTMLDialogElement).open || ($('#howto') as HTMLDialogElement).open;
     document.addEventListener('keydown', e => {
       const mod = e.ctrlKey || e.metaKey;
       if (mod && e.key.toLowerCase() === 's') { e.preventDefault(); $('#btn-save').click(); return; }
@@ -722,16 +724,77 @@ export class UI {
     });
   }
 
+  // ---- "how to" popups ----------------------------------------------------------------------
+  /** Show how to use a template's labels (once, unless asked for). Returns true if it was shown. */
+  private howToShown = new Set<string>();
+  howTo(id: string, force = false, then?: () => void): boolean {
+    const key = id === 'visual' || id === 'concept' ? 'label' : id;
+    const steps: Record<string, { title: string; pic?: string; items: string[] }> = {
+      label: {
+        title: 'How to label your design',
+        pic: `<svg viewBox="0 0 300 120" width="300" height="120" aria-hidden="true"><rect x="8" y="14" width="120" height="92" rx="8" fill="#eef1f6" stroke="#94a3b8" stroke-dasharray="5 4"/><path d="M24 92c16-30 30-44 46-30s26-28 44-34" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><line x1="92" y1="52" x2="186" y2="34" stroke="#e11d48" stroke-width="2.5"/><circle cx="92" cy="52" r="7" fill="#e11d48" stroke="#fff" stroke-width="2.5"/><rect x="186" y="20" width="104" height="30" rx="8" fill="#fff" stroke="#e11d48" stroke-width="2.5"/><text x="238" y="40" text-anchor="middle" font-size="13" fill="#94a3b8" font-family="Lexend, sans-serif">Type a label</text><path d="M84 74l-8 14m8-14 14 4" stroke="#4338ca" stroke-width="2" fill="none" stroke-linecap="round"/><text x="96" y="104" font-size="11" fill="#4338ca" font-family="Lexend, sans-serif">drag the dot</text></svg>`,
+        items: [
+          'Click a label and type. The grey words disappear when you type, and they are never printed.',
+          'Drag the <strong>red dot</strong> onto the part of your design that the label is about. The line follows it.',
+          'Drag the label itself to a clear space, so the lines do not cross.',
+          'Need another label? Click <strong>Annotate</strong> on the left. Don\'t need one? Click it and press <kbd>Delete</kbd>.',
+          'Change the colour of a label, its line and its dot on the right.',
+        ],
+      },
+      storyboard: {
+        title: 'How to fill in your storyboard',
+        items: [
+          '<strong>Double-click</strong> a frame to add your sketch, or a photo of a sketch you drew on paper.',
+          'Click the box under a frame and type your notes for that shot. Press <kbd>Esc</kbd> when you have finished.',
+          'Click next to <strong>Time:</strong> to type the timing.',
+          'Need more shots? Click <strong>Next storyboard page</strong> at the bottom. The shot numbers carry on.',
+        ],
+      },
+      mood: {
+        title: 'How to make your mood board',
+        items: [
+          'Drag pictures from your computer onto the frames, or click a frame and choose <strong>Add a picture</strong>.',
+          'Click a colour swatch to change its colour. Its colour code shows underneath.',
+          'Click a keyword or the subtitle and type. Grey words are only on screen and are never printed.',
+          'Don\'t need something? Click it and press <kbd>Delete</kbd>. Add more with the buttons on the left.',
+        ],
+      },
+    };
+    const info = steps[key];
+    if (!info) return false;
+    const store = `plancraft-howto-${key}`;
+    // Shown by itself at most once per visit (and never again after "Don't show this again").
+    if (!force) { if (this.howToShown.has(key)) return false; try { if (localStorage.getItem(store)) return false; } catch { /* private browsing */ } }
+    this.howToShown.add(key);
+    const dlg = $('#howto') as HTMLDialogElement;
+    const never = h('input', { type: 'checkbox' }) as HTMLInputElement;
+    const close = () => { if (never.checked) { try { localStorage.setItem(store, '1'); } catch { /* ignore */ } } if (dlg.open) dlg.close(); then?.(); then = undefined; };
+    dlg.replaceChildren(h('div', { class: 'howto' },
+      h('h2', {}, info.title),
+      info.pic ? h('div', { class: 'howto-pic', html: info.pic }) : null,
+      h('ol', {}, info.items.map(t => h('li', { html: t }))),
+      h('p', { class: 'own' }, 'Use your own words and your own ideas.'),
+      h('div', { class: 'howto-foot' },
+        h('label', { class: 'row check' }, never, "Don't show this again"),
+        h('button', { type: 'button', class: 'primary', autofocus: true, onclick: close }, 'Got it'),
+      ),
+    ));
+    dlg.oncancel = () => close();
+    if (!dlg.open) dlg.showModal();
+    return true;
+  }
+
   // ---- help and recovery ---------------------------------------------------------------------
   helpText() {
     const sec = (title: string, body: string, open = false) => `<details${open ? ' open' : ''}><summary>${title}</summary>${body}</details>`;
+    $('#help-content').addEventListener('click', e => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-howto]'); if (b) { ($('#help') as HTMLDetailsElement).open = false; this.howTo(b.dataset.howto!, true); } });
     $('#help-content').innerHTML = `
       <h2>How to use PlanCraft</h2>
       ${sec('1. Start a plan', '<p>On the start screen, pick what you are planning: a <strong>storyboard</strong>, <strong>mood board</strong>, <strong>visualisation diagram</strong>, <strong>concept design</strong>, <strong>mind map</strong> or a blank page. Everything on the template can be moved, changed or deleted.</p>', true)}
       ${sec('2. Pictures and sketches', '<p>Draw your sketch on paper and take a photo of it. Then click <strong>Picture</strong>, drag the photo onto the page, or paste it with <kbd>Ctrl</kbd>+<kbd>V</kbd>.</p><p>Drop a picture on a <strong>frame</strong> to fill it. <strong>Double-click</strong> a picture in a frame to move or zoom it inside. Tick <em>Make my sketch clearer</em> to whiten the paper and darken the lines of a photo of a sketch.</p>')}
-      ${sec('3. Annotate', '<p>Click <strong>Annotate</strong> to add a label joined to a dot. Type the label, then drag the <strong>dot</strong> onto the part of your design it is about. The line follows when you move either end.</p><p>Good annotations say <em>what</em> something is and <em>why</em> you chose it for the client and audience.</p><p><strong>Number</strong> adds 1, 2, 3 markers if you would rather explain everything in a key.</p>')}
+      ${sec('3. Annotate', '<p>Click <strong>Annotate</strong> to add a label joined to a dot. Type the label, then drag the <strong>dot</strong> onto the part of your design it is about. The line follows when you move either end.</p><p>Empty labels show grey words such as <em>Type a label</em>. These are only on screen: they are never saved in a picture or PDF.</p><p><button type="button" data-howto="label">Show me how to label</button></p><p><strong>Number</strong> adds 1, 2, 3 markers if you would rather explain everything in a key.</p>')}
       ${sec('4. Mind maps', '<p>Click <strong>Mind map</strong> and type your main idea. With an idea selected, press <kbd>Tab</kbd> to add a branch, or <kbd>Enter</kbd> to add an idea next to it. Type straight away to change the words.</p><p><strong>Tidy the map</strong> spreads everything out evenly. Each main branch has its own colour.</p>')}
-      ${sec('5. Storyboards', '<p>Add a sketch or photo to each frame, then click the notes underneath to fill them in: shot type and angle, camera movement, sound and lighting. Add more pages with <em>Next storyboard page</em> at the bottom: the shot numbers carry on.</p>')}
+      ${sec('5. Storyboards', '<p>Add a sketch or photo to each frame, then click the box underneath and type your notes for that shot. Add more pages with <em>Next storyboard page</em> at the bottom: the shot numbers carry on.</p>')}
       ${sec('6. Mood boards', '<p>Drop pictures onto the frames. Click a <strong>colour swatch</strong> to change its colour: the colour code shows underneath. Change the font samples and keywords to suit your theme.</p>')}
       ${sec('7. Text, notes, shapes and arrows', '<p><strong>Text</strong> has titles, headings, text and handwriting. <strong>Sticky note</strong> adds a coloured note. <strong>Shapes</strong> and <strong>Lines</strong> add boxes, circles and arrows.</p><p><strong>Join</strong> draws an arrow from one thing to another. It stays joined when you move them, which is good for flow charts.</p><p>Select something to change its colours, font and size on the right.</p>')}
       ${sec('8. Pages', '<p>Use the strip at the bottom to add, copy, move and delete pages. <em>Add a template page</em> puts a storyboard, mood board or mind map in the same file, so your whole plan is together.</p>')}
