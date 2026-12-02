@@ -284,6 +284,7 @@ export class Editor {
     await ensureFonts(fontsIn(json.objects || []));
     const objs = await util.enlivenObjects<FabricObject>(json.objects || []);
     objs.forEach(o => { this.prepare(o); c.add(o); });
+    this.raiseAnnotations();
     if (this.tool !== 'select') this.setTool(this.tool);
     c.requestRenderAll();
     this.last = JSON.stringify(this.serialize());
@@ -483,6 +484,7 @@ export class Editor {
     o.setPositionByOrigin(p, 'center', 'center');
     this.prepare(o);
     this.canvas.add(o);
+    this.raiseAnnotations();
     o.setCoords();
     if (this.tool !== 'select') (o as any).selectable = false;
     if (select && !this.loading && this.tool === 'select') this.select(o);
@@ -567,7 +569,7 @@ export class Editor {
     this.prepare(dot);
     this.canvas.add(label, dot);
     this.makeConnector({ from: label, to: dot, headB: 'none', stroke: colour, width: 3 * U, owner: label.pcId });
-    this.canvas.bringObjectToFront(dot);
+    this.raiseAnnotations();
     if (!this.loading && this.tool === 'select') this.select(label);
     this.canvas.requestRenderAll();
     if (!this.loading) this.commit();
@@ -698,7 +700,10 @@ export class Editor {
       try {
         const a = await importPicture(file, file.name);
         const sel = this.canvas.getActiveObject();
-        const target = at ? this.frameAt(at) : sel instanceof PicFrame && !sel.pcAsset ? sel : undefined;
+        // Dropped on a frame, or an empty frame is selected, or the page has an empty sketch frame
+        // (visualisation diagram, concept design): the picture goes into it.
+        const emptySketch = this.objects().find(o => o instanceof PicFrame && o.pcRole === 'sketch' && !o.pcAsset) as PicFrame | undefined;
+        const target = at ? this.frameAt(at) : sel instanceof PicFrame && !sel.pcAsset ? sel : emptySketch;
         if (target && !target.pcAsset) { this.select(target); this.fillFrame(target, a); }
         else this.addPicture(a, at ? new Point(at.x + off, at.y + off) : undefined);
         off += 30 * this.U;
@@ -794,6 +799,7 @@ export class Editor {
     });
     const objs = await util.enlivenObjects<FabricObject>(fix);
     objs.forEach(o => { this.prepare(o); this.canvas.add(o); });
+    this.raiseAnnotations();
     return objs;
   }
   private takeJson(objs: FabricObject[]) {
@@ -837,10 +843,29 @@ export class Editor {
     }
   }
 
+  /** Annotations (line, label, dot) and number markers always sit above pictures, shapes and text,
+   *  so a picture added later never hides them. Their order among themselves is kept. */
+  raiseAnnotations() {
+    const c = this.canvas;
+    const objs = this.objects() as any[];
+    const isTop = (o: any) => o instanceof Box && (o.pcRole === 'annotation' || o.pcRole === 'marker');
+    for (const l of objs.filter(isTop)) {
+      for (const o of objs) if (o instanceof Connector && o.pcOwner && o.pcOwner === l.pcId) c.bringObjectToFront(o);
+      c.bringObjectToFront(l);
+    }
+    for (const o of objs) if (o instanceof Pin) c.bringObjectToFront(o);
+  }
+
   arrange(how: 'front' | 'forward' | 'backward' | 'back') {
-    const objs = this.canvas.getActiveObjects();
+    let objs = this.canvas.getActiveObjects();
     if (!objs.length) return;
     const c = this.canvas;
+    // An annotation's line and dot move with its label.
+    const ids = new Set(objs.map((o: any) => o.pcId).filter(Boolean));
+    const parts = this.objects().filter((o: any) => o.pcOwner && ids.has(o.pcOwner) && !objs.includes(o));
+    objs = how === 'back' || how === 'backward' ? [...objs, ...parts] : [...parts, ...objs];
+    objs.sort((a, b) => c.getObjects().indexOf(a) - c.getObjects().indexOf(b));
+    if (how === 'back' || how === 'backward') objs.reverse();
     for (const o of objs) {
       const i = c.getObjects().indexOf(o);
       if (how === 'front') c.bringObjectToFront(o);
@@ -848,8 +873,7 @@ export class Editor {
       else if (how === 'backward') { if (i > 1) c.sendObjectBackwards(o, true); }
       else { c.sendObjectToBack(o); c.sendObjectToBack(this.pageBg); }
     }
-    // Annotation pins stay on top of their labels' pictures.
-    for (const o of this.objects()) if (o instanceof Pin) c.bringObjectToFront(o);
+    this.raiseAnnotations();
     c.requestRenderAll();
     this.commit();
   }
