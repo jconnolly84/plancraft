@@ -695,7 +695,9 @@ export class UI {
       if (mod && e.key.toLowerCase() === 'z') { e.preventDefault(); (e.shiftKey ? ed.redo() : ed.undo()).then(() => this.undoState()); return; }
       if (mod && e.key.toLowerCase() === 'y') { e.preventDefault(); ed.redo().then(() => this.undoState()); return; }
       if (mod && e.key.toLowerCase() === 'd') { e.preventDefault(); ed.duplicate(); return; }
+      // Copy / cut also go through the copy and cut events below, which put a PlanCraft marker on the computer's clipboard.
       if (mod && e.key.toLowerCase() === 'c') { ed.copy(); return; }
+      if (mod && e.key.toLowerCase() === 'x') { if (ed.copy()) setTimeout(() => ed.deleteSelected(), 0); return; }
       if (mod && e.key.toLowerCase() === 'a') { e.preventDefault(); ed.selectAll(); return; }
       if (mod) return;
       if (e.key === 'Tab' && ed.isNode(sel)) { e.preventDefault(); this.editNew(ed.addNode(sel)); return; }
@@ -716,9 +718,22 @@ export class UI {
       else if (k === 'j') ed.setTool(ed.tool === 'connect' ? 'select' : 'connect');
     }, true);
     document.addEventListener('keyup', e => { if (e.key === ' ' && ed.spaceDown) { ed.spaceDown = false; ed.canvas.defaultCursor = ed.tool === 'hand' ? 'grab' : 'default'; } });
+    // Copying things on the page puts a marker on the computer's clipboard. Then Ctrl+V knows the newest copy
+    // came from PlanCraft, and doesn't paste an older screenshot that was still on the clipboard.
+    let clipMark = '';
+    const onCopy = (e: ClipboardEvent) => {
+      if (blocked() || editing() || field() || !ed.canvas.getActiveObjects().length) return;
+      clipMark = `PlanCraft copy ${Date.now()}`;
+      e.clipboardData?.setData('text/plain', clipMark);
+      e.preventDefault();
+    };
+    document.addEventListener('copy', onCopy);
+    document.addEventListener('cut', onCopy);
     document.addEventListener('paste', async e => {
       if (blocked() || editing() || field()) return;
-      const files = [...(e.clipboardData?.files || [])].filter(f => f.type.startsWith('image/'));
+      const text = e.clipboardData?.getData('text/plain') || '';
+      const ours = !!clipMark && text === clipMark;
+      const files = ours ? [] : [...(e.clipboardData?.files || [])].filter(f => f.type.startsWith('image/'));
       if (files.length) { e.preventDefault(); await ed.placePictures(files); return; }
       if (await ed.paste()) e.preventDefault();
     });
@@ -798,7 +813,7 @@ export class UI {
       ${sec('7. Text, notes, shapes and arrows', '<p><strong>Text</strong> has titles, headings, text and handwriting. <strong>Sticky note</strong> adds a coloured note. <strong>Shapes</strong> and <strong>Lines</strong> add boxes, circles and arrows.</p><p><strong>Join</strong> draws an arrow from one thing to another. It stays joined when you move them, which is good for flow charts.</p><p>Select something to change its colours, font and size on the right.</p>')}
       ${sec('8. Pages', '<p>Use the strip at the bottom to add, copy, move and delete pages. <em>Add a template page</em> puts a storyboard, mood board or mind map in the same file, so your whole plan is together.</p>')}
       ${sec('9. Save, export and print', '<p><strong>Save</strong> downloads a <code>.plancraft</code> file with everything in it, pictures too. Open it next lesson with <em>New / open</em>.</p><p><strong>Export PNG</strong> makes a picture of this page for your portfolio. <em>Other exports</em> makes a PDF of every page (to print) or JPG pictures.</p>')}
-      ${sec('Keyboard shortcuts', '<ul><li><kbd>Ctrl</kbd>+<kbd>Z</kbd> undo, <kbd>Ctrl</kbd>+<kbd>Y</kbd> redo</li><li><kbd>Ctrl</kbd>+<kbd>D</kbd> duplicate, <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>V</kbd> copy and paste</li><li><kbd>Delete</kbd> delete, arrow keys nudge (hold <kbd>Shift</kbd> for bigger steps)</li><li><kbd>Tab</kbd> / <kbd>Enter</kbd> add mind-map ideas</li><li><kbd>V</kbd> select, <kbd>H</kbd> or hold <kbd>Space</kbd> to move around the page, <kbd>J</kbd> join things</li><li><kbd>Ctrl</kbd>+scroll zooms the page, <kbd>Esc</kbd> deselects</li><li><kbd>Ctrl</kbd>+<kbd>S</kbd> save</li></ul>')}
+      ${sec('Keyboard shortcuts', '<ul><li><kbd>Ctrl</kbd>+<kbd>Z</kbd> undo, <kbd>Ctrl</kbd>+<kbd>Y</kbd> redo</li><li><kbd>Ctrl</kbd>+<kbd>D</kbd> duplicate, <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>X</kbd> / <kbd>V</kbd> copy, cut and paste</li><li><kbd>Delete</kbd> delete, arrow keys nudge (hold <kbd>Shift</kbd> for bigger steps)</li><li><kbd>Tab</kbd> / <kbd>Enter</kbd> add mind-map ideas</li><li><kbd>V</kbd> select, <kbd>H</kbd> or hold <kbd>Space</kbd> to move around the page, <kbd>J</kbd> join things</li><li><kbd>Ctrl</kbd>+scroll zooms the page, <kbd>Esc</kbd> deselects</li><li><kbd>Ctrl</kbd>+<kbd>S</kbd> save</li></ul>')}
       ${sec('Something went wrong', '<p><strong>Lost your work?</strong> Open PlanCraft again on the same computer and browser and choose <em>Carry on with my last plan</em>. See Recovery.</p><p><strong>A photo will not open?</strong> iPhone HEIC photos must be changed to JPG first. Very big pictures are made smaller automatically.</p><p><strong>Text in the wrong font?</strong> Fonts download the first time you use them. Wait a moment.</p>')}
       ${sec('About PlanCraft', '<p>PlanCraft is a free planning tool made for <a href="https://imediagenius.co.uk/tools/index.html" target="_blank" rel="noopener">iMedia Genius</a>. It runs in your browser: your pictures are never uploaded.</p><p>Made with <a href="https://fabricjs.com" target="_blank" rel="noopener">Fabric.js</a> (MIT), <a href="https://github.com/parallax/jsPDF" target="_blank" rel="noopener">jsPDF</a> (MIT) and <a href="https://stuk.github.io/jszip/" target="_blank" rel="noopener">JSZip</a> (MIT). Fonts from the school font library (SIL Open Font Licence and similar; each licence is in <a href="./school-fonts/" target="_blank" rel="noopener">school-fonts</a>). <a href="./licences.txt" target="_blank" rel="noopener">Licences</a>.</p>')}
     `;
