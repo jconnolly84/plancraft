@@ -208,3 +208,12 @@ dialog.small { width: 470px; }
 .howto .own { background: #eef2ff; border-radius: 10px; padding: 8px 12px; color: #3730a3; font-weight: 500; margin: 12px 0; }
 .howto-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .howto-foot .row { margin: 0; color: var(--muted); }
+
+/* Tutorials drop-down (public/tutorials-menu.js + public/tutorials.json) */
+#tutorial-videos > summary { color: #fde68a; font-weight: 600; }
+#tutorial-videos ul { list-style: none; margin: 0; padding: 0; }
+#tutorial-videos li { margin: 0; }
+#tutorial-videos li a { display: block; padding: 7px 6px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+#tutorial-videos li a:hover, #tutorial-videos li a:focus-visible { background: var(--soft); }
+#tutorial-videos small { color: #64748b; }
+#tutorial-videos .tut-all a { font-weight: 600; border-bottom: 0; color: var(--brand); }
